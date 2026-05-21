@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-surface-bright: #fafaed;
+  --color-on-primary-container: #c9f17c;
+  --color-surface-dim: #dadbce;
+  --color-surface-container-highest: #e3e3d7;
+  --color-on-tertiary-fixed-variant: #414b23;
+  --color-inverse-primary: #add463;
+  --color-tertiary-container: #606a3f;
+  --color-tertiary-fixed-dim: #c1cc98;
+  --color-on-secondary: #ffffff;
+  --color-on-background: #1a1c15;
+  --color-on-error-container: #93000a;
+  --color-surface-variant: #e3e3d7;
+  --color-on-error: #ffffff;
+  --color-inverse-surface: #2f3129;
+  --color-primary-fixed: #c9f07c;
+  --color-on-primary-fixed: #141f00;
+  --color-on-primary: #ffffff;
+  --color-on-secondary-fixed-variant: #3e4c00;
+  --color-secondary-fixed-dim: #b9d164;
+  --color-outline-variant: #c4c9b4;
+  --color-primary-fixed-dim: #add463;
+  --color-surface-container-low: #f4f5e7;
+  --color-secondary-fixed: #d5ed7d;
+  --color-outline: #747967;
+  --color-secondary-container: #d2ea7a;
+  --color-secondary: #536500;
+  --color-surface-container-lowest: #ffffff;
+  --color-inverse-on-surface: #f1f2e5;
+  --color-on-secondary-container: #576a00;
+  --color-primary-container: #4f6f00;
+  --color-surface-container: #eeefe2;
+  --color-on-secondary-fixed: #171e00;
+  --color-background: #fafaed;
+  --color-surface-tint: #496800;
+  --color-on-tertiary-fixed: #171e00;
+  --color-tertiary-fixed: #dde8b2;
+  --color-on-surface: #1a1c15;
+  --color-on-tertiary-container: #dfeab3;
+  --color-tertiary: #485229;
+  --color-error: #ba1a1a;
+  --color-error-container: #ffdad6;
+  --color-primary: #3c5500;
+  --color-on-tertiary: #ffffff;
+  --color-surface-container-high: #e8e9dc;
+  --color-on-primary-fixed-variant: #364e00;
+  --color-on-surface-variant: #444939;
+  --color-surface: #fafaed;
+
+  --font-sans: "Plus Jakarta Sans", "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --radius-DEFAULT: 1rem;
+  --radius-lg: 2rem;
+  --radius-xl: 3rem;
+  --radius-full: 9999px;
+}
+
+/* Custom scrollbar hiding utilities */
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-background);
+  color: var(--color-on-background);
+}
+
